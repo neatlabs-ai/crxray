@@ -1,0 +1,1 @@
+"""CRXRAY desktop GUI (CustomTkinter)."""

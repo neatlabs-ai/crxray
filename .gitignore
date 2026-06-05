@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.crxray
+.crxray_demo/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
